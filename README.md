@@ -24,3 +24,11 @@ This starter does not claim to verify Roblox purchases automatically. Staff must
 
 ## Important
 This is the first working foundation, not the complete feature list yet. DM modmail, full two-way support relay, customer reviews/profiles, redemption of points for rewards, purchase notifications, full reporting, and automated delivery still need to be added and tested.
+
+## Roblox verification and join roles
+- Set `AUTO_ROLE_ID` to the role new members receive when they join.
+- Set `MEMBER_ROLE_ID` to the role awarded after Roblox ownership verification. The auto role is removed after successful verification.
+- Set `GUILD_ID` to your Discord server ID.
+- Enable **Server Members Intent** in Discord Developer Portal → Bot → Privileged Gateway Intents. This is required for join-role automation.
+- Run `/verify-panel` to post the verification panel, or members can use `/verify`.
+- Verification checks a temporary code in the public Roblox profile description. Users never need to share their password.
